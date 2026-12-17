@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:07040e,100:8b5cf6&text=Lucas%20Laliche&fontColor=c4a6ff&fontSize=56&fontAlignY=38&desc=Product%20Engineer%20React%20%26%20gestion%20de%20projet&descColor=ffffff&descSize=20&descAlignY=60" alt="Lucas Laliche, Product Engineer React" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:07040e,100:8b5cf6&text=Lucas%20Laliche&fontColor=c4a6ff&fontSize=56&fontAlignY=38&desc=Product%20Engineer%20React%20%C2%B7%20Gestion%20de%20projet&descColor=ffffff&descSize=20&descAlignY=60" alt="Lucas Laliche, Product Engineer React" />
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1600&color=C4A6FF&center=true&vCenter=true&width=620&lines=Chef+de+projet+qui+code;Du+besoin+%C3%A0+la+d%C3%A9mo;React+%C2%B7+TypeScript+%C2%B7+Flutter" alt="Chef de projet qui code · Du besoin à la démo" /></a>
 
