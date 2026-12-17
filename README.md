@@ -25,7 +25,7 @@ Je cadre les besoins avec le Product Owner et les designers, je développe les f
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=react,ts,graphql,vite,threejs,html,css&theme=dark" alt="Front-end" /><br />
+<img src="https://skillicons.dev/icons?i=react,js,ts,graphql,vite,threejs,html,css&theme=dark" alt="Front-end" /><br />
 <img src="https://skillicons.dev/icons?i=flutter,dart,python,fastapi,postgres&theme=dark" alt="Mobile et back-end" /><br />
 <img src="https://skillicons.dev/icons?i=git,gitlab,docker&theme=dark" alt="Outils" />
 
